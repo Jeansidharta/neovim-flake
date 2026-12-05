@@ -22,7 +22,7 @@ vim.lsp.enable("emmet_language_server")
 vim.lsp.enable("astro")
 vim.lsp.enable("qmlls")
 vim.lsp.enable("zls")
-vim.lsp.enable("openscad_ls")
+vim.lsp.enable("openscad_lsp")
 
 if vim.fn.executable("pyrefly") == 1 then
 	vim.lsp.enable("pyrefly")
