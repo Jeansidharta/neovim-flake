@@ -172,3 +172,7 @@ vim.diagnostic.config({
 	virtual_text  = true,
 	float         = { border = "rounded", source = "if_many" },
 })
+
+-- Totally disable netrw
+vim.g.loaded_netrw = 1
+vim.g.loaded_netrwPlugin = 1

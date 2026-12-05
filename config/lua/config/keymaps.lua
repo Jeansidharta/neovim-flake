@@ -199,24 +199,19 @@ local function diagostic_qflist_all()
 end
 
 utils.keymaps({
-	-- ========== Splits ===========
-	{ "<leader>s<Up>",    ":split<CR><c-w>k<CR>",    desc = "Split up" },
-	{ "<leader>s<Down>",  ":split<CR>",              desc = "Split down" },
-	{ "<leader>s<Left>",  ":vsplit<CR><c-w>h<CR>",   desc = "Split left" },
-	{ "<leader>s<Right>", ":vsplit<CR>",             desc = "Split right" },
 	-- ========== Diagnostics ==========
-	{ "<leader>dq",       vim.diagnostic.setqflist,  desc = "Send diagnostics to qf list" },
-	{ "<leader>dQ",       diagostic_qflist_all,      desc = "Send diagnostics to qf list" },
-	{ "<leader>df",       vim.diagnostic.open_float, desc = "Show diagnostics on current line" },
-	{ "<leader>dd",       toggle_diagnostics,        desc = "Toggle diagnostics" },
-	{ "<leader>di",       toggle_inlay_hints,        desc = "Toggle inlay hints" },
-	{ "<leader>dc",       toggle_codelens,           desc = "Toggle Codelens" },
-	{ "<leader>ds",       toggle_semantic_tokens,    desc = "Toggle Semantic tokens highlighting" },
+	{ "<leader>dq", vim.diagnostic.setqflist,  desc = "Send diagnostics to qf list" },
+	{ "<leader>dQ", diagostic_qflist_all,      desc = "Send diagnostics to qf list" },
+	{ "<leader>df", vim.diagnostic.open_float, desc = "Show diagnostics on current line" },
+	{ "<leader>dd", toggle_diagnostics,        desc = "Toggle diagnostics" },
+	{ "<leader>di", toggle_inlay_hints,        desc = "Toggle inlay hints" },
+	{ "<leader>dc", toggle_codelens,           desc = "Toggle Codelens" },
+	{ "<leader>ds", toggle_semantic_tokens,    desc = "Toggle Semantic tokens highlighting" },
 	-- ========== Quick Fix ==========
-	{ "<leader>cc",       toggle_quick_fix,          desc = "Toggle Quick Fix" },
+	{ "<leader>cc", toggle_quick_fix,          desc = "Toggle Quick Fix" },
 	-- ========== LSP ==========
-	{ "grD",              vim.lsp.buf.declaration,   desc = "Go to declaration" },
-	{ "grd",              vim.lsp.buf.definition,    desc = "Go to definition" },
+	{ "grD",        vim.lsp.buf.declaration,   desc = "Go to declaration" },
+	{ "grd",        vim.lsp.buf.definition,    desc = "Go to definition" },
 	{
 		"<C-k>",
 		function()
@@ -272,6 +267,7 @@ utils.keymaps({
 	{ "++",          '"zyymzo```<ESC>\'z==O```<ESC>"zP', desc = "Run current line" },
 	{ "<leader>io",  new_file_selector,                  desc = "New file selector" },
 	{ "<C-H>",       vim.cmd.nohlsearch,                 desc = "Remove highlights" },
+	{ '-',           '<Plug>(nvim-dir-up)',              desc = "Open dir explorer" },
 
 	-- ==================== Plugins ====================
 	-- ========== Atone.nvim ==========
